@@ -1,4 +1,4 @@
-# Admin Commands
+# Admin
 Use **[command] [arg]** for the below listed admin commands:
  - **startmatch**: force the match to start, requires warmup.
  - **endmatch**: force the match to end, requires a match in progress.
@@ -18,7 +18,7 @@ Use **[command] [arg]** for the below listed admin commands:
  - **readyall**: force all players to ready status (during readying warmup status)
  - **unreadyall**: force all players to NOT ready status (during readying warmup status)
 
-# Client Commands - Player Configuration
+# Client Player Config
 Use **[command] [arg]** for the below listed client commands:
  - **announcer**: toggles support of QL match announcer events (uses vo_evil set, needs converting to 22KHz PCM WAV)
  - **fm**: toggle frag messages
@@ -27,7 +27,7 @@ Use **[command] [arg]** for the below listed client commands:
  - **kb**: toggle kill beeps
  - **timer**: toggle match timer drawing
 
-# Client Commands - Gameplay
+# Client Gameplay
  - **hook/unhook**: hook/unhook off-hand grapple
  - **followkiller** : auto-follow killers when spectating (disabled by default)
  - **followleader** : when spectating, auto-follows leading player
@@ -50,7 +50,7 @@ Use **[command] [arg]** for the below listed client commands:
  - **time-out** : call a time out, only 1 allowed per player and lasts for value set by g_dm_timeout_length (in seconds). **g_dm_timeout_length 0** disables time outs
  - **follow [clientname/clientnum]**: follow a specific player.
 
-# Vote Commands
+# Voting
 Use **callvote [command] [arg]** for the below listed vote commands:
  - **map**: changes the level to the specified map, map needs to be a part of the map list.
  - **nextmap**: forces level change to the next map.
