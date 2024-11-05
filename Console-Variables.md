@@ -58,18 +58,18 @@
 * **g_frag_messages**: draw frag messages (default 1)
 
 * **g_gametype**: cvar sets gametype by index number, this is the current list:
-* * 	0: Campaign (not used at present, use deathmatch 0 as usual)
-* * 	1. Free for All
-* * 	2. Duel
-* * 	3. Team Deathmatch
-* * 	4. Capture the Flag
-* * 	5. Clan Arena
-* * 	6. Freeze Tag (WIP)
-* * 	7. CaptureStrike
-* * 	8. Red Rover
-* * 	9. Last Man Standing
-* * 	10. Horde
-* * 	11. Race (WIP)
+0. Campaign (not used at present, use deathmatch 0 as usual)
+1. Free for All
+2. Duel
+3. Team Deathmatch
+4. Capture the Flag
+5. Clan Arena
+6. Freeze Tag (WIP)
+7. CaptureStrike
+8. Red Rover
+9. Last Man Standing
+10. Horde
+11. Race (WIP)
 
 * **g_inactivity**: Values above 0 enables an inactivity timer for players, specifying number of seconds since last input to point of flagging the player as inactive. A warning is sent to the player 10 seconds before triggering and once triggered, the player is moved to spectators. Inactive clients are noted as such using the 'players' command. (default: 120)
 
@@ -92,9 +92,9 @@
 * **g_round_countdown**: sets round countdown time (in seconds) in round-based gametypes (default 10)
 
 * **g_ruleset**: gameplay rules (default 2):
-* * 	1. Quake II Rerelease
-* * 	2. Muff Mode (rebalanced Q2Re)
-* * 	3. Quake III Arena style
+1. Quake II Rerelease
+2. Muff Mode (rebalanced Q2Re)
+3. Quake III Arena style
 
 * **g_showhelp**: when set to 1, prints a quick explanation about game modifications to players. (default: 1)
 
