@@ -1,4 +1,5 @@
 **bot_name_prefix**: allows changing bot name prefixes (blank to remove) (default "B|")
+
 **g_allow_admin**: allows administrative powers (default 1)
 **g_allow_custom_skins**: when set to 0, reverts any custom player models or skins to stock replacements (default: 0)
 **g_allow_forfeit**: Allows a player to forfeit the match, currently only for Duels (default 1)
